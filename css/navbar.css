@@ -40,7 +40,7 @@
     flex-direction: column;
     padding-top: 2rem;
     overflow-x: hidden;
-    transition: 0.4s ease-out;
+    transition: 0.3s ease-out;
   }
 
   .navbar ul.open {
