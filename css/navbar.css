@@ -24,19 +24,26 @@
   display: none;
 }
 
-@media screen and (max-width: 768px) {
-  .navbar #open-menu {
+@media screen and (max-width: 800px) {
+  .navbar #open-menu.open,
+  .navbar #close-menu.open {
     display: block;
   }
 
   .navbar ul {
     background-color: green;
     position: fixed;
-    left: 0;
+    right: 0;
     top: 0;
-    width: 100%;
+    width: 0;
     height: 100%;
     flex-direction: column;
     padding-top: 2rem;
+    overflow-x: hidden;
+    transition: 0.4s ease-out;
+  }
+
+  .navbar ul.open {
+    width: 100%;
   }
 }
